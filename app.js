@@ -2,7 +2,7 @@
   'use strict';
 
   // Set this to the public link of the page so "I-SHARE" sends the right address.
-  var SHARE_URL = '';
+  var SHARE_URL = 'https://juiamaelmael-dotcom.github.io/pamasko-site/';
 
   var $ = function (s) { return document.querySelector(s); };
   var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
